@@ -1,2 +1,2 @@
 # EVALUACION 1
-PARCIALLLLLLLLL
+Ejercicio evaluativo del parcial 1
